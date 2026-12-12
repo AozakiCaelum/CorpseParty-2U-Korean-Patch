@@ -6,7 +6,7 @@ Steam Windows판 비공식 한글패치입니다.
 
 ## 📥 다운로드
 
-[한글패치 다운로드](https://github.com/ArishTear/CorpseParty-2U-Korean-Patch/releases)
+콥스파티 한글패치 최신 버전 바로가기
 
 ## 📌 번역 현황
 
